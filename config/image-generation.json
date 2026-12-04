@@ -1,0 +1,480 @@
+{
+  "_note": "專案自訂格式。生成器為 src/textures.js（執行時 Canvas 繪製），不是任何 Skill 官方設定格式；程式不讀取此檔，它是工作清單與紀錄。",
+  "items": [
+    {
+      "id": "player",
+      "category": "player",
+      "description": "見習小將，八家將臉譜、金冠、紅袍、令旗",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 16,
+      "sourceHeight": 24,
+      "frames": 11,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "right",
+      "output": "runtime texture key 'player'",
+      "priority": 1,
+      "status": "completed"
+    },
+    {
+      "id": "ghost",
+      "category": "enemy",
+      "description": "遊魂，淡藍半透明",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 16,
+      "sourceHeight": 16,
+      "frames": 2,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "right",
+      "output": "runtime texture key 'ghost'",
+      "priority": 1,
+      "status": "completed"
+    },
+    {
+      "id": "jiangshi",
+      "category": "enemy",
+      "description": "殭屍，清朝官帽、黃符、前伸雙手",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 16,
+      "sourceHeight": 24,
+      "frames": 2,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "right",
+      "output": "runtime texture key 'jiangshi'",
+      "priority": 1,
+      "status": "completed"
+    },
+    {
+      "id": "paper",
+      "category": "enemy",
+      "description": "紙紮人，黑髮髻、白臉紅腮、藍袍",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 16,
+      "sourceHeight": 24,
+      "frames": 3,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "right",
+      "output": "runtime texture key 'paper'",
+      "priority": 1,
+      "status": "completed"
+    },
+    {
+      "id": "ghostfire",
+      "category": "hazard",
+      "description": "鬼火，青綠色火焰",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 12,
+      "sourceHeight": 16,
+      "frames": 3,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "none",
+      "output": "runtime texture key 'ghostfire'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "boss",
+      "category": "boss",
+      "description": "魔神仔，深色毛團、紅臉黃眼、葉冠、長手",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 48,
+      "sourceHeight": 48,
+      "frames": 5,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "left",
+      "output": "runtime texture key 'boss'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "tiles",
+      "category": "tile",
+      "description": "紅磚頂/紅磚/木板/琉璃瓦/山石頂/山石/廟埕石板/封印牆",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 16,
+      "sourceHeight": 16,
+      "frames": 8,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "none",
+      "output": "runtime texture key 'tiles'",
+      "priority": 1,
+      "status": "completed"
+    },
+    {
+      "id": "coin",
+      "category": "item",
+      "description": "金紙（旋轉）",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 10,
+      "sourceHeight": 12,
+      "frames": 4,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "none",
+      "output": "runtime texture key 'coin'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "heal",
+      "category": "item",
+      "description": "平安符",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 10,
+      "sourceHeight": 12,
+      "frames": 1,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "none",
+      "output": "runtime texture key 'heal'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "burner",
+      "category": "item",
+      "description": "香爐（未點燃/點燃）",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 20,
+      "sourceHeight": 24,
+      "frames": 2,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "none",
+      "output": "runtime texture key 'burner'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "talisman",
+      "category": "projectile",
+      "description": "玩家符咒",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 12,
+      "sourceHeight": 7,
+      "frames": 1,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "right",
+      "output": "runtime texture key 'talisman'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "papermoney",
+      "category": "projectile",
+      "description": "紙紮人紙錢",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 7,
+      "sourceHeight": 7,
+      "frames": 1,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "none",
+      "output": "runtime texture key 'papermoney'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "leaf",
+      "category": "projectile",
+      "description": "魔神仔竹葉",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 9,
+      "sourceHeight": 5,
+      "frames": 1,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "right",
+      "output": "runtime texture key 'leaf'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "shockwave",
+      "category": "projectile",
+      "description": "落地地波",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 14,
+      "sourceHeight": 12,
+      "frames": 2,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "none",
+      "output": "runtime texture key 'shockwave'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "temple",
+      "category": "decor",
+      "description": "廟宇正面，燕尾脊",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 160,
+      "sourceHeight": 112,
+      "frames": 1,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "none",
+      "output": "runtime texture key 'temple'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "stall",
+      "category": "decor",
+      "description": "夜市攤位",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 56,
+      "sourceHeight": 40,
+      "frames": 1,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "none",
+      "output": "runtime texture key 'stall'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "lantern",
+      "category": "decor",
+      "description": "紅燈籠",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 12,
+      "sourceHeight": 20,
+      "frames": 1,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "none",
+      "output": "runtime texture key 'lantern'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "grave",
+      "category": "decor",
+      "description": "墓碑",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 18,
+      "sourceHeight": 18,
+      "frames": 1,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "none",
+      "output": "runtime texture key 'grave'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "gate",
+      "category": "decor",
+      "description": "競技場封印門",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 32,
+      "sourceHeight": 64,
+      "frames": 1,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "none",
+      "output": "runtime texture key 'gate'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "bg_sky",
+      "category": "background",
+      "description": "夜空、星星、月亮",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 480,
+      "sourceHeight": 272,
+      "frames": 1,
+      "displayScale": 2,
+      "transparent": false,
+      "direction": "none",
+      "output": "runtime texture key 'bg_sky'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "bg_mountains",
+      "category": "background",
+      "description": "遠山剪影（可循環）",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 480,
+      "sourceHeight": 272,
+      "frames": 1,
+      "displayScale": 2,
+      "transparent": false,
+      "direction": "none",
+      "output": "runtime texture key 'bg_mountains'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "bg_town",
+      "category": "background",
+      "description": "街屋燕尾脊剪影＋燈籠串（可循環）",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 480,
+      "sourceHeight": 272,
+      "frames": 1,
+      "displayScale": 2,
+      "transparent": false,
+      "direction": "none",
+      "output": "runtime texture key 'bg_town'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "bg_forest",
+      "category": "background",
+      "description": "竹林剪影（可循環）",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 480,
+      "sourceHeight": 272,
+      "frames": 1,
+      "displayScale": 2,
+      "transparent": false,
+      "direction": "none",
+      "output": "runtime texture key 'bg_forest'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "hud_heart",
+      "category": "ui",
+      "description": "平安符生命圖示（滿/空）",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 11,
+      "sourceHeight": 11,
+      "frames": 1,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "none",
+      "output": "runtime texture key 'hud_heart'",
+      "priority": 2,
+      "status": "completed"
+    },
+    {
+      "id": "hud_tal",
+      "category": "ui",
+      "description": "符咒圖示（滿/空）",
+      "generator": "procedural-canvas (src/textures.js)",
+      "prompt": null,
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 7,
+      "sourceHeight": 11,
+      "frames": 1,
+      "displayScale": 2,
+      "transparent": true,
+      "direction": "none",
+      "output": "runtime texture key 'hud_tal'",
+      "priority": 2,
+      "status": "completed"
+    }
+  ]
+}

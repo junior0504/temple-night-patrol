@@ -1,0 +1,52 @@
+{
+  "gameType": "橫向平台動作",
+  "initialScope": "單一連續關卡（廟口→夜市→後山墓仔埔→Boss），約 5–8 分鐘",
+  "currentStep": "STEP 13",
+  "currentQuestion": null,
+  "completedSteps": [
+    "STEP 00",
+    "STEP 01",
+    "STEP 02",
+    "STEP 03",
+    "STEP 04",
+    "STEP 05",
+    "STEP 06",
+    "STEP 07",
+    "STEP 08",
+    "STEP 09",
+    "STEP 10",
+    "STEP 11",
+    "STEP 12",
+    "STEP 13"
+  ],
+  "answers": {
+    "gameType": "橫向平台動作",
+    "theme": "台灣廟宇神話",
+    "difficulty": "平衡有挑戰",
+    "otherDesign": "採用 AI 推薦方案"
+  },
+  "pendingApprovals": [
+    "開發者親自遊玩驗收（PLAYTEST.md 第 3 節）"
+  ],
+  "approvedDocuments": [
+    "GDD.md",
+    "ART_BIBLE.md",
+    "VFX_DESIGN.md",
+    "GAME_BALANCE.md",
+    "IMAGE_GENERATION.md",
+    "WORKFLOW.md"
+  ],
+  "generatedAssets": "見 config/asset-manifest.json（全部為程式生成）",
+  "blockers": [],
+  "deferredTasks": [
+    "第二關與新 Boss",
+    "能力解鎖（衝刺、下劈）",
+    "手把/觸控操作"
+  ],
+  "knownLimitations": [
+    "未安裝 game-skills.txt 所列 Skills，以替代方案完成",
+    "無 ImageGen，美術為程式生成像素圖",
+    "AI 測試以瀏覽器腳本驅動，尚未有真人完整通關紀錄"
+  ],
+  "status": "completed_with_limitations"
+}

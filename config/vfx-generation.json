@@ -1,0 +1,242 @@
+{
+  "_note": "專案自訂格式。PixelFX 未安裝，特效全部以 Phaser 粒子/Tween/程式貼圖實作於 src/scenes/GameScene.js（createEffects 與各事件函式）。frames/fps 只適用於 spritesheet 類特效。",
+  "effects": [
+    {
+      "id": "slash",
+      "category": "attack",
+      "description": "令旗揮擊新月弧光",
+      "generator": "spritesheet (procedural)",
+      "colors": [
+        "#f2c14e",
+        "#fff6d0"
+      ],
+      "frames": 3,
+      "fps": 30,
+      "loop": false,
+      "transparent": true,
+      "trigger": "按 X/J",
+      "blendMode": "ADD",
+      "status": "completed"
+    },
+    {
+      "id": "talisman-trail",
+      "category": "attack",
+      "description": "符咒拖尾粒子",
+      "generator": "phaser particles",
+      "colors": [
+        "#f2d75a",
+        "#ffffff"
+      ],
+      "frames": null,
+      "fps": null,
+      "loop": false,
+      "transparent": true,
+      "trigger": "符咒飛行",
+      "blendMode": "NORMAL",
+      "status": "completed"
+    },
+    {
+      "id": "hit-spark",
+      "category": "hit",
+      "description": "命中十字火花＋白閃＋頓幀 60ms",
+      "generator": "phaser particles + tint",
+      "colors": [
+        "#ffffff",
+        "#fff0a0",
+        "#f2c14e"
+      ],
+      "frames": null,
+      "fps": null,
+      "loop": false,
+      "transparent": true,
+      "trigger": "擊中敵人",
+      "blendMode": "NORMAL",
+      "status": "completed"
+    },
+    {
+      "id": "ghost-fade",
+      "category": "death",
+      "description": "遊魂消散，向上飄",
+      "generator": "phaser particles",
+      "colors": [
+        "#cfeeff",
+        "#8fc3e8"
+      ],
+      "frames": null,
+      "fps": null,
+      "loop": false,
+      "transparent": true,
+      "trigger": "收服遊魂",
+      "blendMode": "NORMAL",
+      "status": "completed"
+    },
+    {
+      "id": "paper-ash",
+      "category": "death",
+      "description": "紙灰飛散",
+      "generator": "phaser particles",
+      "colors": [
+        "#f2d75a",
+        "#c8333a",
+        "#2a2440",
+        "#f4efe4"
+      ],
+      "frames": null,
+      "fps": null,
+      "loop": false,
+      "transparent": true,
+      "trigger": "收服殭屍/紙紮人",
+      "blendMode": "NORMAL",
+      "status": "completed"
+    },
+    {
+      "id": "double-jump-ring",
+      "category": "movement",
+      "description": "二段跳光環",
+      "generator": "tween",
+      "colors": [
+        "#f2c14e"
+      ],
+      "frames": null,
+      "fps": null,
+      "loop": false,
+      "transparent": true,
+      "trigger": "二段跳",
+      "blendMode": "NORMAL",
+      "status": "completed"
+    },
+    {
+      "id": "dust",
+      "category": "movement",
+      "description": "跑步/落地煙塵",
+      "generator": "phaser particles",
+      "colors": [
+        "#b8b0c8",
+        "#8a8298"
+      ],
+      "frames": null,
+      "fps": null,
+      "loop": false,
+      "transparent": true,
+      "trigger": "跑步、跳躍、落地",
+      "blendMode": "NORMAL",
+      "status": "completed"
+    },
+    {
+      "id": "hurt-flash",
+      "category": "feedback",
+      "description": "全畫面紅閃＋鏡頭震動＋無敵閃爍",
+      "generator": "UI rectangle tween + camera shake",
+      "colors": [
+        "#c8000a"
+      ],
+      "frames": null,
+      "fps": null,
+      "loop": false,
+      "transparent": true,
+      "trigger": "玩家受傷",
+      "blendMode": "NORMAL",
+      "status": "completed"
+    },
+    {
+      "id": "checkpoint-flame",
+      "category": "item",
+      "description": "香爐點燃火焰與持續冒煙",
+      "generator": "phaser particles",
+      "colors": [
+        "#ffb347",
+        "#ff7a3a",
+        "#f2c14e"
+      ],
+      "frames": null,
+      "fps": null,
+      "loop": true,
+      "transparent": true,
+      "trigger": "碰到香爐",
+      "blendMode": "NORMAL",
+      "status": "completed"
+    },
+    {
+      "id": "lantern-glow",
+      "category": "ambient",
+      "description": "燈籠光暈呼吸閃爍",
+      "generator": "ADD blended texture + tween",
+      "colors": [
+        "#ff6040"
+      ],
+      "frames": null,
+      "fps": null,
+      "loop": true,
+      "transparent": true,
+      "trigger": "常駐",
+      "blendMode": "ADD",
+      "status": "completed"
+    },
+    {
+      "id": "boss-telegraph",
+      "category": "boss",
+      "description": "飛撲前蹲下抖動、吐葉前染色",
+      "generator": "sprite frame + tint",
+      "colors": [
+        "#ffd080"
+      ],
+      "frames": null,
+      "fps": null,
+      "loop": false,
+      "transparent": true,
+      "trigger": "Boss 出招前",
+      "blendMode": "NORMAL",
+      "status": "completed"
+    },
+    {
+      "id": "boss-shockwave",
+      "category": "boss",
+      "description": "落地地波",
+      "generator": "spritesheet (procedural)",
+      "colors": [
+        "#ff7a3a",
+        "#fff0c0"
+      ],
+      "frames": 2,
+      "fps": 12,
+      "loop": true,
+      "transparent": true,
+      "trigger": "Boss 落地",
+      "blendMode": "NORMAL",
+      "status": "completed"
+    },
+    {
+      "id": "boss-phase2",
+      "category": "boss",
+      "description": "紅色閃光＋背景紅幕",
+      "generator": "camera flash + rectangle",
+      "colors": [
+        "#8a0010"
+      ],
+      "frames": null,
+      "fps": null,
+      "loop": false,
+      "transparent": true,
+      "trigger": "Boss 生命 ≤ 50%",
+      "blendMode": "NORMAL",
+      "status": "completed"
+    },
+    {
+      "id": "boss-death",
+      "category": "boss",
+      "description": "連續火焰與紙灰爆炸",
+      "generator": "phaser particles + tween",
+      "colors": [
+        "#ffb347",
+        "#f2c14e"
+      ],
+      "frames": null,
+      "fps": null,
+      "loop": false,
+      "transparent": true,
+      "trigger": "Boss 擊敗",
+      "blendMode": "NORMAL",
+      "status": "completed"
+    }
+  ]
+}

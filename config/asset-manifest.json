@@ -1,0 +1,427 @@
+{
+  "_note": "所有素材皆於執行時由 src/textures.js 生成（Phaser texture key），沒有外部圖檔；音效與配樂由 src/audio.js 以 Web Audio 合成。",
+  "textures": [
+    {
+      "id": "player",
+      "category": "player",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 16,
+      "frameHeight": 24,
+      "frames": 11,
+      "displaySize": "32x48 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "ghost",
+      "category": "enemy",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 16,
+      "frameHeight": 16,
+      "frames": 2,
+      "displaySize": "32x32 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "jiangshi",
+      "category": "enemy",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 16,
+      "frameHeight": 24,
+      "frames": 2,
+      "displaySize": "32x48 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "paper",
+      "category": "enemy",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 16,
+      "frameHeight": 24,
+      "frames": 3,
+      "displaySize": "32x48 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "ghostfire",
+      "category": "hazard",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 12,
+      "frameHeight": 16,
+      "frames": 3,
+      "displaySize": "24x32 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "boss",
+      "category": "boss",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 5,
+      "displaySize": "96x96 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "tiles",
+      "category": "tile",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 16,
+      "frameHeight": 16,
+      "frames": 8,
+      "displaySize": "32x32 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "coin",
+      "category": "item",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 10,
+      "frameHeight": 12,
+      "frames": 4,
+      "displaySize": "20x24 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "heal",
+      "category": "item",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 10,
+      "frameHeight": 12,
+      "frames": 1,
+      "displaySize": "20x24 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "burner",
+      "category": "item",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 20,
+      "frameHeight": 24,
+      "frames": 2,
+      "displaySize": "40x48 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "talisman",
+      "category": "projectile",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 12,
+      "frameHeight": 7,
+      "frames": 1,
+      "displaySize": "24x14 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "papermoney",
+      "category": "projectile",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 7,
+      "frameHeight": 7,
+      "frames": 1,
+      "displaySize": "14x14 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "leaf",
+      "category": "projectile",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 9,
+      "frameHeight": 5,
+      "frames": 1,
+      "displaySize": "18x10 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "shockwave",
+      "category": "projectile",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 14,
+      "frameHeight": 12,
+      "frames": 2,
+      "displaySize": "28x24 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "temple",
+      "category": "decor",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 160,
+      "frameHeight": 112,
+      "frames": 1,
+      "displaySize": "320x224 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "stall",
+      "category": "decor",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 56,
+      "frameHeight": 40,
+      "frames": 1,
+      "displaySize": "112x80 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "lantern",
+      "category": "decor",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 12,
+      "frameHeight": 20,
+      "frames": 1,
+      "displaySize": "24x40 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "grave",
+      "category": "decor",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 18,
+      "frameHeight": 18,
+      "frames": 1,
+      "displaySize": "36x36 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "gate",
+      "category": "decor",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 32,
+      "frameHeight": 64,
+      "frames": 1,
+      "displaySize": "64x128 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "bg_sky",
+      "category": "background",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 480,
+      "frameHeight": 272,
+      "frames": 1,
+      "displaySize": "960x544 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "bg_mountains",
+      "category": "background",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 480,
+      "frameHeight": 272,
+      "frames": 1,
+      "displaySize": "960x544 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "bg_town",
+      "category": "background",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 480,
+      "frameHeight": 272,
+      "frames": 1,
+      "displaySize": "960x544 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "bg_forest",
+      "category": "background",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 480,
+      "frameHeight": 272,
+      "frames": 1,
+      "displaySize": "960x544 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "hud_heart",
+      "category": "ui",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 11,
+      "frameHeight": 11,
+      "frames": 1,
+      "displaySize": "22x22 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "hud_tal",
+      "category": "ui",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 7,
+      "frameHeight": 11,
+      "frames": 1,
+      "displaySize": "14x22 螢幕像素（鏡頭 2 倍）",
+      "load": "scene.textures.createCanvas",
+      "usedIn": "GameScene/UIScene",
+      "status": "completed"
+    },
+    {
+      "id": "slash",
+      "category": "vfx",
+      "path": "runtime: src/textures.js",
+      "frameWidth": 32,
+      "frameHeight": 28,
+      "frames": 3,
+      "status": "completed"
+    },
+    {
+      "id": "px / spark / smoke / ring / glow",
+      "category": "vfx",
+      "path": "runtime: src/textures.js",
+      "status": "completed"
+    }
+  ],
+  "audio": [
+    {
+      "id": "jump",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "djump",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "land",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "swing",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "throw",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "hit",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "kill",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "hurt",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "coin",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "heal",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "checkpoint",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "shoot",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "fall",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "roar",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "slam",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "bossdie",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "win",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "lose",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "select",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "music:patrol",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    },
+    {
+      "id": "music:boss",
+      "path": "runtime: src/audio.js",
+      "status": "completed"
+    }
+  ]
+}

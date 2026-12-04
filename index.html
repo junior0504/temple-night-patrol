@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>廟口夜巡</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23b8202b'/><rect x='4' y='3' width='8' height='10' fill='%23f2c14e'/><rect x='6' y='5' width='4' height='1' fill='%23b8202b'/><rect x='7' y='7' width='2' height='4' fill='%23b8202b'/></svg>" />
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <main class="layout">
+    <aside class="panel">
+      <p class="eyebrow">NIGHT PATROL&nbsp;&nbsp;/&nbsp;&nbsp;農曆七月初一前夜</p>
+      <h1>廟口夜巡</h1>
+      <p class="story">鬼門提早開了一道縫。<br />廟裡的將爺們出巡未歸，只剩你這個見習小將——<br />拿起令旗與符咒，從廟口一路巡到後山，把魔神仔請回去。</p>
+
+      <section class="stats" aria-live="polite">
+        <div class="stat"><span>平安</span><b id="stat-hp">5 / 5</b></div>
+        <div class="bar"><i id="bar-hp" style="width:100%"></i></div>
+        <div class="stat"><span>符咒</span><b id="stat-ammo">5 / 5</b></div>
+        <div class="bar gold"><i id="bar-ammo" style="width:100%"></i></div>
+        <div class="stat"><span>區域</span><b id="stat-zone">—</b></div>
+      </section>
+
+      <hr />
+
+      <dl class="keys">
+        <dt>← →　或　A D</dt><dd>移動</dd>
+        <dt>Z　/　空白鍵　/　↑</dt><dd>跳躍（空中可再跳一次）</dd>
+        <dt>X　/　J</dt><dd>揮令旗（近戰）</dd>
+        <dt>C　/　K</dt><dd>擲符咒（遠程，會慢慢回復）</dd>
+        <dt>Enter</dt><dd>開始／重新開始</dd>
+        <dt>P　/　Esc</dt><dd>暫停</dd>
+      </dl>
+
+      <p class="tip">點燃香爐可記錄進度。撿金紙加分，撿平安符補血。<br />掉下懸崖會扣血並回到上一個香爐。</p>
+
+      <div class="buttons">
+        <button id="btn-start" type="button">開始巡境</button>
+        <button id="btn-boss" type="button">直接挑戰魔神仔</button>
+        <button id="btn-sfx" type="button">音效：開</button>
+        <button id="btn-music" type="button">配樂：開</button>
+      </div>
+    </aside>
+
+    <section class="stage">
+      <div id="game"></div>
+      <p class="credit">Phaser 3 · 所有圖像與聲音皆由程式即時生成</p>
+    </section>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

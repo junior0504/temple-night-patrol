@@ -1,0 +1,67 @@
+{
+  "_units": "speed: pixels/second, accel: pixels/second^2, time: milliseconds, damage: HP removed, chance: 0-1",
+  "world": { "tileSize": 16, "gravity": 1000, "fallDeathMargin": 48 },
+  "player": {
+    "maxHp": 5,
+    "lives": 3,
+    "runSpeed": 135,
+    "groundAccel": 1500,
+    "airAccel": 950,
+    "groundDrag": 1600,
+    "jumpVelocity": 345,
+    "doubleJumpVelocity": 300,
+    "jumpCutMultiplier": 0.45,
+    "maxFallSpeed": 520,
+    "coyoteTime": 90,
+    "jumpBuffer": 120,
+    "invincibleTime": 1100,
+    "knockbackX": 160,
+    "knockbackY": 220,
+    "hitstop": 60
+  },
+  "attack": {
+    "meleeDamage": 1,
+    "meleeCooldown": 280,
+    "meleeActiveTime": 120,
+    "meleeRangeX": 24,
+    "meleeRangeY": 20,
+    "meleeKnockback": 140,
+    "talismanDamage": 2,
+    "talismanSpeed": 320,
+    "talismanCooldown": 350,
+    "talismanMax": 5,
+    "talismanRegen": 2600,
+    "talismanLifetime": 1100
+  },
+  "enemies": {
+    "ghost": { "hp": 2, "speed": 48, "aggroRange": 170, "contactDamage": 1, "score": 100 },
+    "jiangshi": { "hp": 3, "hopInterval": 950, "hopVelocityX": 75, "hopVelocityY": 230, "aggroRange": 210, "contactDamage": 1, "score": 200 },
+    "paper": { "hp": 2, "walkSpeed": 32, "shootInterval": 2100, "shootRange": 230, "projectileSpeed": 150, "contactDamage": 1, "score": 150 },
+    "ghostfire": { "contactDamage": 1 }
+  },
+  "boss": {
+    "name": "魔神仔",
+    "hp": 42,
+    "phase2Threshold": 0.5,
+    "idleTime": 1150,
+    "idleTimePhase2": 750,
+    "leapVelocityY": 470,
+    "shockwaveSpeed": 170,
+    "fanCount": 5,
+    "fanCountPhase2": 7,
+    "fanSpeed": 150,
+    "summonCount": 2,
+    "contactDamage": 1,
+    "score": 3000
+  },
+  "items": {
+    "coinScore": 10,
+    "healAmount": 2,
+    "enemyHealDropChance": 0.12
+  },
+  "rating": {
+    "S": { "maxTime": 300, "maxDeaths": 0, "minCoinRatio": 0.8 },
+    "A": { "maxTime": 420, "maxDeaths": 1, "minCoinRatio": 0.5 },
+    "B": { "maxTime": 600, "maxDeaths": 3, "minCoinRatio": 0 }
+  }
+}
