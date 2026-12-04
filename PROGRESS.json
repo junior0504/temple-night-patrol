@@ -43,8 +43,7 @@
   ],
   "knownLimitations": [
     "未安裝 game-skills.txt 所列 Skills，以替代方案完成",
-    "無 ImageGen，美術為程式生成像素圖",
-    "開發者回饋難度偏難（4–5 次才通關），目前數值未調整"
+    "無 ImageGen，美術為程式生成像素圖"
   ],
   "status": "completed_with_limitations",
   "playtest": {
@@ -53,5 +52,13 @@
     "difficulty": "偏難",
     "bugs": "無"
   },
-  "deployment": "https://junior0504.github.io/temple-night-patrol/"
+  "deployment": "https://junior0504.github.io/temple-night-patrol/",
+  "balanceChanges": [
+    {
+      "date": "2026-12-04",
+      "reason": "開發者回饋偏難",
+      "changes": "Boss 生命 42→34、第二階段間隔 750→950ms、受傷無敵 1100→1400ms、符咒回復 2600→2000ms",
+      "retested": "待開發者再次試玩"
+    }
+  ]
 }
