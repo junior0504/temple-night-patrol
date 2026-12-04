@@ -25,9 +25,7 @@
     "difficulty": "平衡有挑戰",
     "otherDesign": "採用 AI 推薦方案"
   },
-  "pendingApprovals": [
-    "開發者親自遊玩驗收（PLAYTEST.md 第 3 節）"
-  ],
+  "pendingApprovals": [],
   "approvedDocuments": [
     "GDD.md",
     "ART_BIBLE.md",
@@ -46,7 +44,14 @@
   "knownLimitations": [
     "未安裝 game-skills.txt 所列 Skills，以替代方案完成",
     "無 ImageGen，美術為程式生成像素圖",
-    "AI 測試以瀏覽器腳本驅動，尚未有真人完整通關紀錄"
+    "開發者回饋難度偏難（4–5 次才通關），目前數值未調整"
   ],
-  "status": "completed_with_limitations"
+  "status": "completed_with_limitations",
+  "playtest": {
+    "date": "2026-12-04",
+    "result": "開發者嘗試 4–5 次後通關",
+    "difficulty": "偏難",
+    "bugs": "無"
+  },
+  "deployment": "https://junior0504.github.io/temple-night-patrol/"
 }
