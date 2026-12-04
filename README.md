@@ -3,7 +3,7 @@
 > 鬼門提早開了一道縫。廟裡的將爺們出巡未歸，只剩你這個見習小將——
 > 拿起令旗與符咒，從廟口一路巡到後山，把魔神仔請回去。
 
-**線上遊玩：** [《廟口夜巡》](https://GITHUB帳號.github.io/temple-night-patrol/)
+**線上遊玩：** [《廟口夜巡》](https://junior0504.github.io/temple-night-patrol/)
 
 生成式影音創作課程｜AI 遊戲開發作業（依吳英豪老師提供的 AGENTS.md 規格驅動流程製作）
 
